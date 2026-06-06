@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Online Exam Portal</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: #f4f6f9;
+        }
+
+        /* HEADER */
+        .header {
+            background: linear-gradient(90deg, #0d6efd, #0047ab);
+            color: white;
+            padding: 15px;
+            text-align: center;
+            font-weight: bold;
+            font-size: 22px;
+        }
+
+        /* MARQUEE */
+        .marquee-box {
+            background: #ffc107;
+            color: black;
+            font-weight: bold;
+            padding: 8px;
+            font-size: 16px;
+        }
+
+        /* HERO */
+        .hero {
+            height: 85vh;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero img {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: opacity 1s ease-in-out;
+        }
+
+        .overlay {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.6);
+        }
+
+        .content {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            color: white;
+            z-index: 2;
+        }
+
+        .content h1 {
+            font-size: 42px;
+            font-weight: bold;
+        }
+
+        .content p {
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        /* BUTTONS */
+        .btn-custom {
+            padding: 12px 30px;
+            font-size: 16px;
+            border-radius: 30px;
+            margin: 10px;
+            transition: 0.3s;
+        }
+
+        .btn-user {
+            background: #28a745;
+            color: white;
+        }
+
+        .btn-user:hover {
+            transform: scale(1.08);
+        }
+
+        .btn-admin {
+            background: #ffc107;
+            color: black;
+        }
+
+        .btn-admin:hover {
+            transform: scale(1.08);
+        }
+
+        /* FEATURES */
+        .features {
+            padding: 50px;
+            text-align: center;
+        }
+
+        .feature-box {
+            padding: 20px;
+            border-radius: 12px;
+            background: white;
+            box-shadow: 0px 5px 20px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .feature-box:hover {
+            transform: translateY(-10px);
+        }
+
+        /* FOOTER */
+        .footer {
+            background: #0d6efd;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+        .about-section h2 {
+            border-left: 5px solid #ffc107;
+            padding-left: 10px;
+        }
+    </style>
+</head>
+
+<body>
+<br>
+<!-- HEADER -->
+<div class="header">
+    🎓 Online Exam System Portal..
+</div>
+<br>
+<!-- 🔥 MARQUEE -->
+<div class="marquee-box">
+    <marquee>
+        🚀 Welcome to Online Exam Portal | ⏱ Time is Limited – Use it Smartly | 🧠 Boost Your Brain Power & Logic | 🎯 Focus on Accuracy | 💡 Success Comes with Practice | ⚡ Give Your Best & Achieve Excellence
+    </marquee>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+
+        <img src="{{ url_for('static', filename='images/img1.jpg') }}" class="slide">
+        <img src="{{ url_for('static', filename='images/img2.jpg') }}" class="slide">
+        <img src="{{ url_for('static', filename='images/img3.jpg') }}" class="slide">
+        <img src="{{ url_for('static', filename='images/img4.jpg') }}" class="slide">
+        <img src="{{ url_for('static', filename='images/img5.jpg') }}" class="slide">
+
+    <div class="overlay"></div>
+
+    <div class="content">
+        <h1>Empowering Your Future 🚀</h1>
+        <p>Test your skills, improve logic & boost your brain power</p>
+
+        <a href="/user_login" class="btn btn-custom btn-user"
+            title="Login to access your exam and start answering questions">
+           👨‍🎓 User Login
+        </a>
+
+        <a href="/admin" class="btn btn-custom btn-admin"
+           title="Access admin dashboard to create questions, manage exams, and monitor student performance">
+           🛠 Admin Login
+        </a>
+
+    </div>
+
+</div>
+<br><br>
+<!-- FEATURES -->
+<div class="container features">
+    <div class="row">
+
+        <div class="col-md-4">
+            <div class="feature-box">
+                <h5>⏱ Timed Exams</h5>
+                <p>45 seconds per question with smart timing system.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="feature-box">
+                <h5>🧠 Smart Evaluation</h5>
+                <p>Instant result with detailed performance analysis.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="feature-box">
+                <h5>🔐 Secure System</h5>
+                <p>Attempt control with professional tracking system.</p>
+            </div>
+        </div>
+
+    </div>
+</div>
+<br><br>
+<!-- ABOUT SECTION -->
+<div class="about-section py-5" style="background: #f8f9fa;">
+    <div class="container">
+        <div class="row align-items-center">
+
+            <!-- LEFT IMAGE -->
+            <div class="col-md-6 text-center">
+                <img src="{{ url_for('static', filename='images/about_exam.png') }}">
+            </div>
+
+            <!-- RIGHT CONTENT -->
+            <div class="col-md-6">
+                <h2 style="color:#0d6efd; font-weight:bold;">About Online Exam System</h2><br><br>
+
+                <p style="font-size:15px; color:#444;">
+                    Our Online Examination System is designed to provide a secure, fast,
+                    and efficient way to conduct exams digitally. It allows students to
+                    test their knowledge with real-time evaluation and instant results.
+                </p>
+
+                <p style="font-size:15px; color:#444;">
+                    The system focuses on improving <b>logical thinking</b>,
+                    <b>time management</b>, and <b>accuracy</b>. It supports multiple
+                    subjects and ensures fair examination through advanced tracking
+                    and security features.
+                </p>
+
+                <p style="font-size:15px; color:#444;">
+                    This platform is ideal for students, teachers, and institutions
+                    to conduct exams smoothly and professionally.
+                </p>
+
+            </div>
+
+        </div>
+    </div>
+</div>
+<br> <br>
+<!-- FOOTER -->
+<div class="footer" style="background:#1e3a6d; padding:40px 20px; color:white;">
+
+    <div class="container">
+        <div class="row text-start">
+
+            <!-- ADDRESS -->
+            <div class="col-md-4 mb-3">
+                <h5 style="color:#ffc107;">📍 Address</h5><br>
+                <p>
+                    Online Exam System <br>
+                    Late N.A.Deshmukh College <br>
+                    Chandur bazar,Pin Code - 444704
+                </p>
+
+                <p>🌐 www.onlineexam.com</p>
+
+                <p>📞 Helpline: +91 9021475326</p>
+            </div>
+
+            <!-- QUICK LINKS -->
+            <div class="col-md-4 mb-3">
+                <h5 style="color:#ffc107;">🔗 Quick Links</h5><br>
+                <ul style="list-style:none; padding:0;">
+                    <li><a href="/" style="color:white; text-decoration:none;">🏠 Home</a></li>
+                    <li><a href="/user_login" style="color:white; text-decoration:none;">👨‍🎓 User Login</a></li>
+                    <li><a href="/admin" style="color:white; text-decoration:none;">🛠 Admin Login</a></li>
+                    <li><a href="/register" style="color:white; text-decoration:none;">📝 Register</a></li>
+                </ul>
+            </div>
+
+            <!-- SOCIAL + INFO -->
+            <div class="col-md-4 mb-3">
+                <h5 style="color:#ffc107;">📊 System Info</h5><br>
+
+                <p>👨‍💻 Developed By: Dipesh Sonar </p>
+                <p>📅 Last Updated: 2026</p>
+
+                <h6 style="margin-top:15px;">Follow Us</h6>
+
+                <a href="#" style="color:white; margin-right:10px;">🔴 YouTube</a>
+                <a href="#" style="color:white; margin-right:10px;">📘 Facebook</a>
+                <a href="#" style="color:white;">📸 Instagram</a>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- BOTTOM BAR -->
+    <div style="border-top:1px solid #ccc; margin-top:20px; padding-top:10px; text-align:center;">
+        © 2026 Online Exam System | All Rights Reserved
+    </div>
+
+</div>
+
+<!-- 🔥 IMAGE SLIDER SCRIPT -->
+<script>
+    let slides = document.querySelectorAll('.slide');
+    let index = 0;
+
+    function showSlides() {
+        slides.forEach((slide, i) => {
+            slide.style.opacity = (i === index) ? "1" : "0";
+        });
+
+        index = (index + 1) % slides.length;
+    }
+
+    setInterval(showSlides, 3000);
+    showSlides();
+</script>
+
+</body>
+</html>

@@ -299,6 +299,8 @@ def view_result():
         })
 
     return render_template("result.html",
+
+
                            score=score,
                            total=len(questions),
                            details=result_details)
